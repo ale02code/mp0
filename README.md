@@ -1,10 +1,11 @@
-# Astro Starter Kit: Basics
+# MP0 Converter
 
-```sh
-npm create astro@latest -- --template basics
-```
+## Dev Dependencies
+npx astro add tailwind
+TypeScript
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Color Palette
+![Color Palette Img](./design/color-palette.jpeg)
 
 ## 🚀 Project Structure
 
@@ -13,7 +14,7 @@ Inside of your Astro project, you'll see the following folders and files:
 ```text
 /
 ├── public/
-│   └── favicon.svg
+│   └── favicon.ico
 ├── src
 │   ├── assets
 │   │   └── astro.svg
